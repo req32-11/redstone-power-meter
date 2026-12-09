@@ -8,3 +8,7 @@ run-log.txt
 .idea/
 *.iml
 out/
+install-watch.ps1
+install-watch.log
+gui-test.png
+gui-test2.png

@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="redstonepower"
-version="22.1.0"
+version="22.2.0"
 displayName="Redstone Power Meter"
 description='''
 Look at redstone dust and the HUD shows its power level (0-15) with the exact vanilla color ramp,

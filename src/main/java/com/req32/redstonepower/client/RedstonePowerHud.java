@@ -29,6 +29,7 @@ public final class RedstonePowerHud implements GuiLayer {
 
     private static final int LINE_HEIGHT = 10;
     private static final int HEX_TEXT_COLOR = 0xFFD0D0D0;
+    private static final int HELP_TEXT_COLOR = 0xFF8A8A8A;
     private static final int PANEL_COLOR = 0x99101010;
 
     public static void onRegisterGuiLayers(RegisterGuiLayersEvent event) {
@@ -64,19 +65,23 @@ public final class RedstonePowerHud implements GuiLayer {
 
         Component decimalLine = Component.literal("红石强度 " + power + " / 15");
         Component hexLine = Component.literal("HEX " + toHex(power) + " / F");
+        Component helpLine = Component.literal("按 H 打开换算器");
 
         int centerX = g.guiWidth() / 2;
         int y = g.guiHeight() / 2 + 20;
-        int panelWidth = Math.max(mc.font.width(decimalLine), mc.font.width(hexLine));
+        int panelWidth = Math.max(
+                Math.max(mc.font.width(decimalLine), mc.font.width(hexLine)),
+                mc.font.width(helpLine));
 
         g.fill(
                 centerX - panelWidth / 2 - 4,
                 y - 2,
                 centerX + panelWidth / 2 + 4,
-                y + LINE_HEIGHT * 2 + 1,
+                y + LINE_HEIGHT * 3 + 1,
                 PANEL_COLOR);
         g.centeredText(mc.font, decimalLine, centerX, y, color);
         g.centeredText(mc.font, hexLine, centerX, y + LINE_HEIGHT, HEX_TEXT_COLOR);
+        g.centeredText(mc.font, helpLine, centerX, y + LINE_HEIGHT * 2, HELP_TEXT_COLOR);
     }
 
     /** 0-9 stay digits, 10-15 become A-F, so 15 (full signal) prints as F. */

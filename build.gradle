@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.141'
 }
 
-version = '22.1.0'
+version = '22.2.0'
 group = 'com.req32.redstonepower'
 base { archivesName = 'redstonepower' }
 
