@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="redstonepower"
+version="22.0.0"
+displayName="Redstone Power Meter"
+description='''
+Look at redstone dust and the HUD shows its power level (0-15) with the exact vanilla color ramp.
+'''
+authors="req32"
+
+[[dependencies.redstonepower]]
+modId="neoforge"
+type="required"
+versionRange="[26.1,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.redstonepower]]
+modId="minecraft"
+type="required"
+versionRange="[26.1,)"
+ordering="NONE"
+side="CLIENT"
